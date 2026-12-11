@@ -725,7 +725,8 @@ total += (count - 5) * extra;
 
 const uzmanSure = count * uzman;
 const hekimSure = count * hekim;
-const year = new Date().getFullYear();
+const today = new Date();
+const year = today.getFullYear() + (today.getMonth() === 11 ? 1 : 0);
 
 CURRENT_OFFER = {
 type:"service",
@@ -942,7 +943,8 @@ price:price
 });
 }
 
-const year = new Date().getFullYear();
+const today = new Date();
+const year = today.getFullYear() + (today.getMonth() === 11 ? 1 : 0);
 
 CURRENT_OFFER = {
 type:"serviceSpecial",
